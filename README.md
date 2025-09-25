@@ -1,12 +1,59 @@
-# React + Vite
+# Rick & Morty Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application built with **React + Vite** that consumes the [Rick and Morty API](https://rickandmortyapi.com/) to list, search, and explore characters from the show.
 
-Currently, two official plugins are available:
+This project was originally designed in class to consume the **PokéAPI**, but I decided to adapt it to the **Rick and Morty** universe.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 📋 Character listing with name, species, status, and last known location.
+- 🔍 Real-time search (with debounce) to filter characters by name.
+- ↔️ Pagination to browse through all API results.
+- 👤 Detail page for each character with extended information.
+- 🎨 UI styled with **Tailwind CSS**.
+- ⚡ Configured with **Vite** for fast development.
+
+---
+
+## 🛠️ Tech Stack
+
+- [React](https://reactjs.org/)
+- [Vite](https://vitejs.dev/)
+- [React Router](https://reactrouter.com/)
+- [Axios](https://axios-http.com/)
+- [Tailwind CSS](https://tailwindcss.com/)
+
+---
+
+## 📦 Installation and Usage
+
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+npm install
+
+---
+
+## Run in development mode:
+
+npm run dev
+
+---
+
+📂 Project Structure
+
+src/
+  api/              # Rick and Morty API client
+  components/       # Reusable components (Header, Footer, Card, SearchBar)
+  pages/            # Pages (CharactersPage, CharacterDetailPage)
+  App.jsx           # Main routes
+  main.jsx          # App entry point
+
+👨‍🏫 Credits
+
+Class project adapted by Juan Carlos Moreno using the Rick and Morty API.
+

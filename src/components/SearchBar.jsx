@@ -1,15 +1,14 @@
 import { useState, useEffect } from 'react'
 import useDebounce from '../hooks/useDebounce'
 
-export default function SearchBar({ onSearch, placeholder = 'Buscar un Pokemon'}) {
-
+export default function SearchBar({ onSearch, placeholder = 'Buscar un personaje…' }) {
   const [input, setInput] = useState('')
   const debouncedInput = useDebounce(input, 300)
 
   useEffect(() => {
-    onSearch(debouncedInput.trim().toLowerCase())
+    // puedes dejar el toLowerCase o quitarlo, la API soporta mayúsculas/minúsculas
+    onSearch(debouncedInput.trim())
   }, [debouncedInput, onSearch])
-
 
   return (
     <div className='mb-4'>

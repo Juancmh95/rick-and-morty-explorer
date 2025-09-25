@@ -1,13 +1,14 @@
-// src/components/Card.jsx
-export default function Card({ name, image }) {
+
+export default function Card({ image, title, subtitle, footer }) {
   return (
-    <div className="bg-white rounded-lg shadow p-4 flex flex-col items-center transition hover:shadow-lg">
-      <img
-        src={image}
-        alt={name}
-        className="w-20 h-20 mb-2"
-      />
-      <h2 className="capitalize font-semibold text-lg">{name}</h2>
+    <div className="bg-white/80 dark:bg-white/5 rounded-lg shadow hover:shadow-md transition overflow-hidden">
+      {image && <img src={image} alt={title} className="w-full aspect-square object-cover" />}
+      <div className="p-4">
+        <h3 className="text-lg font-semibold">{title}</h3>
+        {subtitle && <p className="text-sm opacity-80 mt-1">{subtitle}</p>}
+        {footer && <p className="text-xs opacity-70 mt-3">{footer}</p>}
+      </div>
     </div>
   );
 }
+
